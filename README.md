@@ -90,6 +90,10 @@ HTTP Request
 - [7. Role + Permission](#7-role--permission)
 - [8. Authentication: JWT + Refresh Token + Logout](#8-authentication-jwt--refresh-token--logout)
 
+[![Rust Axum REST API 소개 영상](docs/asset/rust-axum-layered-rest-api-intro.gif)](https://drive.google.com/file/d/1AAy081Szvoo2RkFpbfVHGRHpd4GkvYF5/preview)
+
+> 이미지를 클릭하면 전체 영상을 볼 수 있습니다.
+
 ## 1. 계층 간 단순 변환
 Entity와 Response DTO처럼 단순한 변환은 `From` / `Into`를 사용합니다.
 
