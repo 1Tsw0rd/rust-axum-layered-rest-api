@@ -90,6 +90,10 @@ HTTP Request
 - [7. Role + Permission](#7-role--permission)
 - [8. Authentication: JWT + Refresh Token + Logout](#8-authentication-jwt--refresh-token--logout)
 
+[![Rust Axum REST API intro video](docs/asset/rust-axum-layered-rest-api-intro-en.gif)](https://drive.google.com/file/d/1_lxQKIEg2BT9HDlCJ_iceZN7AFo4N-K4/preview)
+
+> Click the image to watch the full video.
+
 ## 1. Simple Conversion Between Layers
 For simple conversions, such as between an Entity and a Response DTO, `From` / `Into` are used.
 
